@@ -6,11 +6,11 @@ Application web complète réalisée dans le cadre du **Projet MERN Stack 2025�
 
 ---
 
-## Liens de Déploiement (à compléter après mise en ligne)
+## Liens de Déploiement
 
-- **Front-End (Vercel) :** `https://votre-projet.vercel.app`
-- **API Back-End (Render) :** `https://votre-api.onrender.com`
-- **Sonde de santé API :** `https://votre-api.onrender.com/api/health`
+- **Front-End (Vercel) :** https://mern-three-beryl.vercel.app
+- **API Back-End (Render) :** https://mern-u7dh.onrender.com
+- **Sonde de santé API :** https://mern-u7dh.onrender.com/api/health
 
 ---
 

@@ -10,7 +10,7 @@ export default function Footer() {
           <strong>PolyProjects</strong> — Plateforme de Gestion de Projets & Équipes (PME)
         </p>
         <p className="footer-sub">
-          Projet MERN Stack {annee} — École Polytechnique de Sousse
+          Projet MERN Stack 2025–{annee} — École Polytechnique de Sousse
         </p>
       </div>
     </footer>

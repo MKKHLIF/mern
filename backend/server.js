@@ -46,7 +46,8 @@ app.get('/api/health', (req, res) => {
     status: 'OK',
     service: 'PolyProjects API',
     database: mongoose.connection.readyState === 1 ? 'connected' : 'connecting',
-    uptimeSeconds: Math.floor(process.uptime())
+    uptimeSeconds: Math.floor(process.uptime()),
+    timestamp: new Date().toISOString()
   });
 });
 
